@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Frame Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="portfolio-card">
+        <header class="info-header">
+          <div class="info-row">
+            <div class="info-left">
+              <p class="label">Park Chiyoung</p>
+            </div>
+            <div class="info-right">
+              <a href="mailto:hello@example.com">Email</a>
+              <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-left">
+              <p class="subtle">Apr, 2026</p>
+            </div>
+            <div class="info-right">
+              <a href="tel:+821012345678">+82 10 1234 5678</a>
+            </div>
+          </div>
+        </header>
+
+        <section class="content-grid">
+          <article
+            class="visual-panel visual-panel-a reveal-item"
+            data-media-type="video"
+            data-media-src="./video/2021 New Year Planet.mp4"
+            data-popup-title="2021 New Year Planet"
+            data-reveal-delay="0"
+            tabindex="0"
+            role="button"
+            aria-label="2021 New Year Planet 원본 보기"
+          >
+            <video class="panel-media" autoplay muted loop playsinline>
+              <source src="./video/2021 New Year Planet.mp4" type="video/mp4" />
+            </video>
+            <div class="media-overlay"></div>
+            <div class="hover-overlay">
+              <p class="hover-title" data-hover-text="2021 New Year Planet"></p>
+            </div>
+          </article>
+
+          <article
+            class="visual-panel visual-panel-b reveal-item"
+            data-media-type="video"
+            data-media-src="./video/2024 Year of Dragon.mp4"
+            data-popup-title="2024 Year of Dragon"
+            data-reveal-delay="120"
+            tabindex="0"
+            role="button"
+            aria-label="2024 Year of Dragon 원본 보기"
+          >
+            <video class="panel-media" autoplay muted loop playsinline>
+              <source src="./video/2024 Year of Dragon.mp4" type="video/mp4" />
+            </video>
+            <div class="media-overlay"></div>
+            <div class="hover-overlay">
+              <p class="hover-title" data-hover-text="2024 Year of Dragon"></p>
+            </div>
+          </article>
+
+          <aside class="text-panel reveal-item" data-reveal-delay="240">
+            <p class="project-index" data-type-text="A1">A1</p>
+            <div class="text-divider"></div>
+            <p class="project-description">
+              브랜드 사이트 리디자인을 가정한 더미 프로젝트입니다. 균형감 있는 프레임 구조와
+              타이포 중심의 화면 구성으로 작업물 포트폴리오의 첫 인상을 정리했습니다. 실제
+              프로젝트가 들어갈 자리에는 핵심 콘셉트, 역할, 사용 툴, 기간 등을 자연스럽게
+              확장할 수 있으며, 화면 전개 방식과 시선 흐름까지 함께 설명하는 소개문이 들어갈 수
+              있습니다. 또한 프로젝트의 목표와 문제 정의, 시각적 방향성, 사용자 경험상의 의도,
+              그리고 최종 결과물이 어떤 맥락에서 완성되었는지까지 연결해서 풀어낼 수 있도록
+              구성했습니다.
+            </p>
+            <ol class="detail-list">
+              <li>Visual Identity Direction</li>
+              <li>Editorial Layout System</li>
+              <li>Responsive Grid Study</li>
+              <li>Dummy Showcase Text</li>
+              <li>Typography Exploration</li>
+              <li>Interaction Notes</li>
+              <li>Concept Development Summary</li>
+              <li>Production Flow Overview</li>
+            </ol>
+          </aside>
+        </section>
+      </section>
+
+      <section class="portfolio-card">
+        <header class="info-header">
+          <div class="info-row info-row-single">
+            <div class="info-left">
+              <p class="label">May 06 2026</p>
+            </div>
+            <div class="info-center">
+              <p class="label">Tst-dmo.WWW</p>
+            </div>
+            <div class="info-right">
+              <p class="label">Test Board C</p>
+            </div>
+          </div>
+        </header>
+
+        <section class="content-grid">
+          <article
+            class="visual-panel visual-panel-c reveal-item"
+            data-media-type="video"
+            data-media-src="./video/2023 Year of Rabbit.mp4"
+            data-popup-title="2023 Year of Rabbit"
+            data-reveal-delay="0"
+            tabindex="0"
+            role="button"
+            aria-label="2023 Year of Rabbit 원본 보기"
+          >
+            <video class="panel-media" autoplay muted loop playsinline>
+              <source src="./video/2023 Year of Rabbit.mp4" type="video/mp4" />
+            </video>
+            <div class="media-overlay"></div>
+            <div class="hover-overlay">
+              <p class="hover-title" data-hover-text="2023 Year of Rabbit"></p>
+            </div>
+          </article>
+
+          <article
+            class="visual-panel visual-panel-d reveal-item"
+            data-media-type="video"
+            data-media-src="./video/2022 Year of Tiger.mp4"
+            data-popup-title="2022 Year of Tiger"
+            data-reveal-delay="120"
+            tabindex="0"
+            role="button"
+            aria-label="2022 Year of Tiger 원본 보기"
+          >
+            <video class="panel-media" autoplay muted loop playsinline>
+              <source src="./video/2022 Year of Tiger.mp4" type="video/mp4" />
+            </video>
+            <div class="media-overlay"></div>
+            <div class="hover-overlay">
+              <p class="hover-title" data-hover-text="2022 Year of Tiger"></p>
+            </div>
+          </article>
+
+          <aside class="text-panel reveal-item" data-reveal-delay="240">
+            <p class="project-index" data-type-text="B2">B2</p>
+            <div class="text-divider"></div>
+            <p class="project-description">
+              두 번째 섹션은 스크롤형 포트폴리오 흐름을 보여주기 위한 샘플입니다. 동일한 구조를
+              반복하면서도 색감과 텍스트 톤을 달리해, 작업물마다 개별적인 분위기를 줄 수 있도록
+              설계했습니다. 같은 그리드 안에서도 콘텐츠의 성격에 따라 이미지 비중, 서술 길이,
+              제목의 강약, 보조 정보의 배열 방식을 조절할 수 있다는 점을 보여주기 위한 예시이며,
+              실제 프로젝트에서는 기획 배경, 제작 과정, 산출물 범위, 협업 방식, 성과 요약 등을
+              보다 긴 호흡으로 덧붙여 포트폴리오의 완성도를 높일 수 있습니다.
+            </p>
+            <ol class="detail-list">
+              <li>Campaign Landing Mockup</li>
+              <li>Grid-Based Presentation</li>
+              <li>Motion Ready Composition</li>
+              <li>Image Placeholder System</li>
+              <li>Content Rhythm Planning</li>
+              <li>Portfolio Narrative</li>
+              <li>Research and Reference Notes</li>
+              <li>Delivery Format Outline</li>
+            </ol>
+          </aside>
+        </section>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" data-close-lightbox="true"></div>
+      <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+        <button class="lightbox-close" type="button" aria-label="팝업 닫기" data-close-lightbox="true">
+          Close
+        </button>
+        <p class="lightbox-title" id="lightbox-title"></p>
+        <div class="lightbox-media-wrap" id="lightbox-media-wrap"></div>
+      </div>
+    </div>
+
+    <script>
+      const panels = document.querySelectorAll(".visual-panel[data-media-src]");
+      const typeTargets = document.querySelectorAll(".project-index[data-type-text]");
+      const revealSections = document.querySelectorAll(".portfolio-card");
+      const lightbox = document.getElementById("lightbox");
+      const lightboxTitle = document.getElementById("lightbox-title");
+      const lightboxMediaWrap = document.getElementById("lightbox-media-wrap");
+
+      function runTypeAnimation() {
+        typeTargets.forEach((target, index) => {
+          const fullText = target.dataset.typeText || "";
+          const startDelay = 1000 + index * 220;
+
+          target.textContent = "";
+          target.classList.add("is-typing");
+
+          window.setTimeout(() => {
+            let charIndex = 0;
+            const typingTimer = window.setInterval(() => {
+              charIndex += 1;
+              target.textContent = fullText.slice(0, charIndex);
+
+              if (charIndex >= fullText.length) {
+                window.clearInterval(typingTimer);
+                target.classList.remove("is-typing");
+              }
+            }, 110);
+          }, startDelay);
+        });
+      }
+
+      function openLightbox(panel) {
+        const mediaType = panel.dataset.mediaType;
+        const mediaSrc = panel.dataset.mediaSrc;
+        const popupTitle = panel.dataset.popupTitle || "";
+
+        lightboxMediaWrap.innerHTML = "";
+        lightboxTitle.textContent = popupTitle;
+
+        let mediaElement;
+
+        if (mediaType === "video") {
+          mediaElement = document.createElement("video");
+          mediaElement.src = mediaSrc;
+          mediaElement.controls = true;
+          mediaElement.autoplay = true;
+          mediaElement.loop = true;
+          mediaElement.playsInline = true;
+        } else {
+          mediaElement = document.createElement("img");
+          mediaElement.src = mediaSrc;
+          mediaElement.alt = popupTitle;
+        }
+
+        mediaElement.className = "lightbox-media";
+        lightboxMediaWrap.appendChild(mediaElement);
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.classList.add("lightbox-open");
+      }
+
+      function runHoverTyping(panel) {
+        const hoverTitle = panel.querySelector(".hover-title[data-hover-text]");
+
+        if (!hoverTitle) return;
+
+        const fullText = hoverTitle.dataset.hoverText || "";
+        const seededLength = Math.max(1, Math.floor(fullText.length * 0.45));
+        const existingTimer = Number(panel.dataset.hoverTypingTimer || 0);
+
+        if (existingTimer) {
+          window.clearInterval(existingTimer);
+        }
+
+        hoverTitle.textContent = fullText.slice(0, seededLength);
+        hoverTitle.classList.add("is-typing");
+
+        let charIndex = seededLength;
+        const typingTimer = window.setInterval(() => {
+          charIndex += 1;
+          hoverTitle.textContent = fullText.slice(0, charIndex);
+
+          if (charIndex >= fullText.length) {
+            window.clearInterval(typingTimer);
+            hoverTitle.classList.remove("is-typing");
+            panel.dataset.hoverTypingTimer = "0";
+          }
+        }, 42);
+
+        panel.dataset.hoverTypingTimer = String(typingTimer);
+      }
+
+      function resetHoverTyping(panel) {
+        const hoverTitle = panel.querySelector(".hover-title[data-hover-text]");
+
+        if (!hoverTitle) return;
+
+        const existingTimer = Number(panel.dataset.hoverTypingTimer || 0);
+
+        if (existingTimer) {
+          window.clearInterval(existingTimer);
+        }
+
+        panel.dataset.hoverTypingTimer = "0";
+        hoverTitle.textContent = "";
+        hoverTitle.classList.remove("is-typing");
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("is-open");
+        lightbox.setAttribute("aria-hidden", "true");
+        lightboxMediaWrap.innerHTML = "";
+        document.body.classList.remove("lightbox-open");
+      }
+
+      panels.forEach((panel) => {
+        panel.addEventListener("click", () => openLightbox(panel));
+        panel.addEventListener("mouseenter", () => runHoverTyping(panel));
+        panel.addEventListener("mouseleave", () => resetHoverTyping(panel));
+        panel.addEventListener("focus", () => runHoverTyping(panel));
+        panel.addEventListener("blur", () => resetHoverTyping(panel));
+        panel.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openLightbox(panel);
+          }
+        });
+      });
+
+      lightbox.addEventListener("click", (event) => {
+        if (event.target.closest("[data-close-lightbox='true']")) {
+          closeLightbox();
+        }
+      });
+
+      window.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && lightbox.classList.contains("is-open")) {
+          closeLightbox();
+        }
+      });
+
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            const items = entry.target.querySelectorAll(".reveal-item");
+
+            if (entry.isIntersecting) {
+              items.forEach((item) => {
+                const delay = Number(item.dataset.revealDelay || 0);
+
+                window.setTimeout(() => {
+                  item.classList.add("is-visible");
+                }, delay);
+              });
+            } else {
+              items.forEach((item) => {
+                item.classList.remove("is-visible");
+              });
+            }
+          });
+        },
+        {
+          threshold: 0.18,
+          rootMargin: "0px 0px -8% 0px",
+        }
+      );
+
+      revealSections.forEach((section) => {
+        revealObserver.observe(section);
+      });
+
+      runTypeAnimation();
+    </script>
+  </body>
+</html>
