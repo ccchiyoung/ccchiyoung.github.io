@@ -193,6 +193,13 @@ a {
   opacity: 1;
 }
 
+@media (hover: none), (pointer: coarse) {
+  .hover-overlay,
+  .hover-title {
+    display: none;
+  }
+}
+
 .lightbox {
   position: fixed;
   inset: 0;
@@ -344,14 +351,41 @@ a {
   }
 
   .info-row {
-    grid-template-columns: 1fr;
-    gap: 10px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+    padding: 8px 0;
+  }
+
+  .info-row-single {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
   }
 
   .info-left,
   .info-center,
   .info-right {
-    justify-content: space-between;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .info-left {
+    justify-content: flex-start;
+  }
+
+  .info-center {
+    justify-content: center;
+  }
+
+  .info-right {
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+  }
+
+  .label,
+  .subtle,
+  .info-right a {
+    font-size: 0.72rem;
+    line-height: 1;
+    white-space: nowrap;
   }
 
   .content-grid {

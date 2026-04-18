@@ -192,6 +192,7 @@
       const lightbox = document.getElementById("lightbox");
       const lightboxTitle = document.getElementById("lightbox-title");
       const lightboxMediaWrap = document.getElementById("lightbox-media-wrap");
+      const supportsHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
       function runTypeAnimation() {
         typeTargets.forEach((target, index) => {
@@ -302,10 +303,14 @@
 
       panels.forEach((panel) => {
         panel.addEventListener("click", () => openLightbox(panel));
-        panel.addEventListener("mouseenter", () => runHoverTyping(panel));
-        panel.addEventListener("mouseleave", () => resetHoverTyping(panel));
-        panel.addEventListener("focus", () => runHoverTyping(panel));
-        panel.addEventListener("blur", () => resetHoverTyping(panel));
+
+        if (supportsHover) {
+          panel.addEventListener("mouseenter", () => runHoverTyping(panel));
+          panel.addEventListener("mouseleave", () => resetHoverTyping(panel));
+          panel.addEventListener("focus", () => runHoverTyping(panel));
+          panel.addEventListener("blur", () => resetHoverTyping(panel));
+        }
+
         panel.addEventListener("keydown", (event) => {
           if (event.key === "Enter" || event.key === " ") {
             event.preventDefault();
